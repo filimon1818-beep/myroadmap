@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Student & Future Professional</title>
+    <style>
+        :root {
+            --mu-red: #da291c;
+            --deep-black: #111111;
+            --soft-black: #1a1a1a;
+            --white: #ffffff;
+            --gray-text: #cccccc;
+        }
+
+        body {
+            font-family: 'Inter', 'Segoe UI', sans-serif;
+            line-height: 1.7;
+            margin: 0;
+            background-color: var(--deep-black);
+            color: var(--white);
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--mu-red) 0%, var(--deep-black) 100%);
+            padding: 4rem 1rem;
+            text-align: center;
+            border-bottom: 4px solid var(--mu-red);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: -40px auto 40px;
+            padding: 30px;
+            background: var(--soft-black);
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            border: 1px solid #333;
+        }
+
+        h2 { color: var(--mu-red); border-bottom: 1px solid #333; padding-bottom: 10px; }
+
+        /* Gallery Styling */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover; /* Keeps images from stretching */
+            border-radius: 8px;
+            border: 2px solid #333;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.03);
+            border-color: var(--mu-red);
+        }
+
+        .plans-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        .plan-box { padding: 15px; background: #252525; border-radius: 8px; border-left: 3px solid var(--mu-red); }
+
+        .contact-section { text-align: center; padding: 40px 0; }
+        .email-btn {
+            display: inline-block;
+            background-color: var(--mu-red);
+            color: white;
+            padding: 15px 35px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .email-btn:hover { background: white; color: var(--mu-red); }
+
+        @media (max-width: 600px) { .plans-grid { grid-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>The Roadmap to 18</h1>
+    <p>Grade 11 | Man United Fan | Future Professional</p>
+</header>
+
+<div class="container">
+    
+    <section>
+        <h2>Gallery</h2>
+        <div class="gallery">
+    <img src="images%20/pic1.jpg" alt="Profile Picture 1">
+    <img src="images%20/pic2.jpg" alt="Profile Picture 2">
+    <img src="images%20/pic3.jpg" alt="Profile Picture 3">
+</div>
+    </section>
+
+    <section>
+        <h2>About Me</h2>
+        <p>I am a Grade 11 student turning 18 soon. Growing up with an older brother and a younger sister, I've learned the importance of family and ambition. While my childhood dream was to be a pro footballer for Manchester United, I’ve decided to focus my energy on high-level professional careers.</p>
+    </section>
+
+    <section>
+        <h2>Career Aspirations</h2>
+        <div class="plans-grid">
+            <div class="plan-box">
+                <strong>Plan A: Medicine</strong>
+                <p>Focusing on medical education to make a difference in healthcare.</p>
+            </div>
+            <div class="plan-box">
+                <strong>Plan B: Mechanical Engineering</strong>
+                <p>A secondary focus on engineering and technical innovation.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <h2>Contact Me</h2>
+        <a href="mailto:filimpn1818@gmail.com" class="email-btn">filimpn1818@gmail.com</a>
+    </section>
+</div>
+
+</body>
+</html>
